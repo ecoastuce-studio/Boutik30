@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07111f">
+<meta name="description" content="Notice de confidentialité de SaaS Radar : stockage local, statistiques avec consentement et services publics utilisés pour les recherches.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://ecoastuce-studio.github.io/Boutik30/confidentialite.html">
+<title>Confidentialité — SaaS Radar</title>
+<style>
+:root{color-scheme:dark;--bg:#07111f;--panel:#102238;--line:#29445e;--text:#edf5ff;--muted:#a9bbce;--green:#7cf0bd}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,Segoe UI,sans-serif}.wrap{max-width:850px;margin:auto;padding:28px 20px 60px}a{color:var(--green)}h1{font-size:clamp(32px,6vw,48px);line-height:1.1}h2{font-size:21px;margin-top:30px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;margin:18px 0}.muted{color:var(--muted);font-size:13px}button{border:1px solid var(--green);border-radius:10px;padding:11px 15px;background:var(--green);color:#062019;font-weight:800;cursor:pointer}
+</style>
+</head>
+<body><main class="wrap">
+<p><a href="./">← Retour à SaaS Radar</a></p>
+<p class="muted">Notice d'information · Version du 7 décembre 2026</p>
+<h1>Confidentialité</h1>
+<p>Cette page explique quelles informations sont utilisées lorsque tu consultes SaaS Radar et comment les contrôler. SaaS Radar est actuellement un prototype pédagogique : il ne propose pas de compte utilisateur ni de synchronisation cloud.</p>
+<div class="panel"><b>En bref</b><ul><li>Les projets et brouillons sont conservés dans le stockage local de ton navigateur.</li><li>Google Analytics 4 et Google Tag Manager ne sont chargés qu'après acceptation des statistiques.</li><li>Refuser les statistiques ne bloque pas les fonctionnalités du site.</li><li>Les recherches du laboratoire de signaux interrogent des services publics externes (Hacker News et GitHub).</li></ul></div>
+<h2>1. Données enregistrées sur ton appareil</h2>
+<p>Le site utilise le stockage local du navigateur (<code>localStorage</code>) pour conserver notamment les réponses du questionnaire, les projets, les concurrents, les brouillons, les rapports et la progression du plan d'action. Ces informations restent sur le navigateur et l'appareil utilisés ; elles ne sont pas synchronisées avec un compte en ligne.</p>
+<p>Si tu effaces les données de navigation, changes de navigateur ou d'appareil, ces sauvegardes peuvent être perdues. Utilise les fonctions d'export et d'import du site pour conserver une copie de tes projets. Évite de saisir des informations personnelles, des mots de passe ou des données confidentielles.</p>
+<h2>2. Statistiques de fréquentation</h2>
+<p>Avec ton accord, le site charge Google Analytics 4 (identifiant de mesure G-HHX3VYY6S6) et Google Tag Manager (GTM-W4DQMXLM) afin de mesurer l'utilisation et la fréquentation. Si tu refuses, ces scripts ne sont pas chargés par le mécanisme de consentement du site.</p>
+<p>Ton choix est conservé dans le stockage local sous la clé <code>sr_analytics_consent_v1</code>. Tu peux le modifier ci-dessous. Les traitements effectués après acceptation dépendent également des réglages des services Google et de leurs propres politiques. Le propriétaire du site doit vérifier les paramètres de conservation, les balises configurées dans Tag Manager et les obligations applicables avant une diffusion plus large.</p>
+<button type="button" id="change-choice">Modifier mon choix sur les statistiques</button>
+<h2>3. Recherches dans le laboratoire de signaux</h2>
+<p>Lorsque tu lances une recherche, le sujet saisi est envoyé aux services publics Hacker News Algolia et GitHub afin de récupérer des discussions ou dépôts correspondants. Ces services peuvent recevoir des informations techniques nécessaires à la requête, conformément à leurs propres politiques de confidentialité. N'inclus pas d'information personnelle dans tes recherches.</p>
+<h2>4. Services externes et liens</h2>
+<p>Le site peut afficher des liens vers des sites tiers. Lorsque tu ouvres ces liens, tu quittes SaaS Radar et les règles du service concerné s'appliquent. Vérifie les informations directement auprès de la source d'origine.</p>
+<h2>5. Tes choix</h2>
+<p>Tu peux refuser les statistiques, modifier ton choix à tout moment avec le bouton ci-dessus, exporter tes projets puis effacer les données du site depuis les paramètres de ton navigateur. L'effacement du stockage local peut supprimer définitivement les projets qui n'ont pas été exportés.</p>
+<h2>6. Responsable et contact</h2>
+<p>Les coordonnées du responsable de publication et un moyen de contact doivent être ajoutés ici avant une diffusion publique plus large. Le propriétaire du site doit compléter cette section et vérifier que cette notice correspond exactement aux outils et traitements effectivement utilisés.</p>
+<p class="muted">Cette notice est une information de transparence pour le prototype ; elle ne constitue pas une garantie de conformité juridique. Les responsables du site doivent la faire vérifier et la compléter selon leur situation.</p>
+<p><a href="./">Retour à SaaS Radar</a></p>
+</main>
+<script>
+(function(){
+  var button=document.getElementById("change-choice");
+  button.addEventListener("click",function(){
+    try{localStorage.removeItem("sr_analytics_consent_v1");}catch(e){}
+    window.location.href="./";
+  });
+})();
+</script>
+</body></html>
