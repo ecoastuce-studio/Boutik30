@@ -75,3 +75,5 @@ Les données du Studio et les recherches sont enregistrées localement dans le n
 - `confidentialite.html` explique le stockage local, les statistiques et les appels aux API publiques.
 
 Avant une diffusion publique plus large, le responsable du site doit compléter ses coordonnées dans la notice, vérifier la configuration réelle de Google Tag Manager et les durées de conservation, puis faire vérifier les obligations applicables. Le bandeau technique ne remplace pas à lui seul une vérification juridique.
+
+- `guide-trouver-idee-saas.html` : guide pratique optimisé pour la recherche organique, avec renvoi vers l'outil.
