@@ -65,3 +65,13 @@ Ne jamais placer une clé API secrète dans le JavaScript exécuté dans le navi
 ## Confidentialité
 
 Les données du Studio et les recherches sont enregistrées localement dans le navigateur. Éviter de saisir des informations personnelles, confidentielles ou des données de connexion. Prévoir une information de confidentialité et un mécanisme de consentement adaptés avant toute collecte ou mesure d'audience destinée aux visiteurs.
+
+## Référencement et confidentialité
+
+- `robots.txt` autorise l'exploration du site et indique le sitemap.
+- `sitemap.xml` référence la page principale et la notice de confidentialité.
+- `index.html` contient les métadonnées SEO, Open Graph, Twitter Card et les données structurées WebApplication.
+- Les scripts Google Analytics 4 et Google Tag Manager ne sont chargés qu'après acceptation des statistiques via le bandeau de consentement.
+- `confidentialite.html` explique le stockage local, les statistiques et les appels aux API publiques.
+
+Avant une diffusion publique plus large, le responsable du site doit compléter ses coordonnées dans la notice, vérifier la configuration réelle de Google Tag Manager et les durées de conservation, puis faire vérifier les obligations applicables. Le bandeau technique ne remplace pas à lui seul une vérification juridique.
